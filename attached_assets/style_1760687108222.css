@@ -1,0 +1,295 @@
+/* تحسين الخط العربي */
+body {
+  font-family: 'Tajawal', 'Cairo', 'Noto Kufi Arabic', Arial, sans-serif;
+  background: #f6f3ee;
+}
+
+/* لون بيجي للأقسام والخلفيات */
+section.bg-white, .bg-white, #modal .bg-white, #saleModal .bg-white, #returnModal .bg-white {
+  background: #f8f5ec !important;
+  color: #3b2f1e !important;
+}
+
+/* توسيط الشعار والنص في الهيدر */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: #f3e9d2 !important;
+  color: #3b2f1e !important;
+}
+header img {
+  box-shadow: 0 2px 12px 0 rgba(59,130,246,0.10);
+  background: #fff;
+  padding: 2px;
+  transition: box-shadow 0.2s;
+}
+header img:hover {
+  box-shadow: 0 4px 24px 0 rgba(59,130,246,0.18);
+}
+
+/* كروت البضاعة */
+#productsGrid > div {
+  background: #fffdfa;
+  color: #3b2f1e;
+  border: 1.5px solid #e5e7eb;
+  box-shadow: 0 1px 4px 0 #e5e7eb55;
+  transition: box-shadow 0.2s, border 0.2s;
+}
+#productsGrid > div:hover {
+  box-shadow: 0 4px 16px 0 #eab30833;
+  border: 1.5px solid #eab308;
+  transform: translateY(-4px) scale(1.02);
+}
+#productsGrid h3, #productsGrid p, #productsGrid span {
+  color: #3b2f1e;
+  text-shadow: 0 1px 2px #fff8;
+}
+
+/* تظليل خفيف للجداول */
+section table {
+  background: #f8f5ec;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  color: #3b2f1e;
+}
+section table thead tr {
+  background: #f3e9d2 !important;
+  color: #3b2f1e !important;
+}
+section table tbody tr:hover {
+  background: #f1e9d2;
+  transition: background 0.2s;
+}
+table tr:hover {
+  background-color: #f1e9d2;
+}
+
+/* تكبير زر الإضافة عند المرور */
+button, label[for] {
+  transition: transform 0.15s, box-shadow 0.15s;
+  font-weight: bold;
+  color: #3b2f1e;
+}
+button:hover, label[for]:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px 0 #eab30833;
+}
+
+/* جعل نافذة المودال أكثر وضوحاً */
+#modal .bg-white, #saleModal .bg-white, #returnModal .bg-white {
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px 0 #eab30833;
+  border: 1.5px solid #eab308;
+}
+
+/* تصغير حجم الخط في الجداول قليلاً */
+table {
+  font-size: 1rem;
+}
+
+/* تحسين معاينة الصورة في المودال */
+#imgPreview {
+  border: 1.5px solid #eab308;
+  background: #f8f5ec;
+}
+
+/* توسيط وتكبير عناوين الأقسام */
+section > div > h2 {
+  font-size: 1.25rem;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  color: #b6893b;
+  text-shadow: 0 1px 2px #fff8, 0 0px 1px #0002;
+}
+
+/* تجميل حقل البحث */
+#searchInput {
+  border-width: 2px;
+  border-color: #eab308;
+  background: #f8f5ec;
+  transition: border 0.2s, box-shadow 0.2s;
+  color: #3b2f1e;
+}
+#searchInput:focus {
+  border-color: #b6893b;
+  box-shadow: 0 0 0 2px #eab30844;
+}
+
+/* تجميل تنبيه المخزون */
+#lowStockAlert {
+  border-right: 4px solid #ef4444;
+  font-weight: bold;
+  background: #fff4e6;
+  color: #b91c1c;
+  text-shadow: 0 1px 2px #fff8;
+}
+
+/* تجميل صور البضائع */
+#productsGrid img,
+.product-img {
+  width: 200px;
+  height: px;
+  object-fit: cover;
+  border: 2px solid #eab308;
+  background: #f3e9d2;
+  transition: box-shadow 0.2s;
+  display: block;
+  margin: 0 auto 0.5rem auto;
+  border-radius: 0.75rem;
+}
+#productsGrid img:hover {
+  box-shadow: 0 4px 16px 0 #eab30833;
+}
+
+/* تحسين أزرار الحذف */
+button.bg-red-600, button.bg-red-800 {
+  background: linear-gradient(90deg, #ef4444 60%, #dc2626 100%);
+  color: #fff !important;
+}
+
+/* تحسين أزرار الحفظ والتصدير */
+button.bg-blue-700, button.bg-green-700, button.bg-green-600, button.bg-yellow-600 {
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: #fff !important;
+}
+
+/* تحسين مظهر المودال عند الفتح */
+#modal, #saleModal, #returnModal {
+  animation: fadeIn 0.25s;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* الوضع الليلي */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #18181b;
+    color: #ffecc7;
+  }
+  header, section.bg-white, .bg-white, #modal .bg-white, #saleModal .bg-white, #returnModal .bg-white {
+    background: #23232a !important;
+    color: #ffecc7 !important;
+  }
+  header img {
+    background: #18181b;
+    border-color: #23232a;
+  }
+  #productsGrid > div {
+    background: #23232a !important;
+    color: #ffecc7;
+    border-color: #b6893b;
+  }
+  #productsGrid > div:hover {
+    box-shadow: 0 4px 16px 0 #eab30855;
+    border: 1.5px solid #ffecc7;
+  }
+  #productsGrid h3, #productsGrid p, #productsGrid span {
+    color: #ffecc7;
+    text-shadow: 0 1px 2px #000a;
+  }
+  #productsGrid img, #imgPreview {
+    background: #23232a;
+    border-color: #b6893b;
+  }
+  section table {
+    background: #23232a;
+    color: #ffecc7;
+  }
+  section table thead tr {
+    background: #2d2d2d !important;
+    color: #ffecc7 !important;
+  }
+  section table tbody tr:hover, table tr:hover {
+    background: #3b2f1e !important;
+  }
+  .shadow-md, .shadow {
+    box-shadow: 0 2px 12px 0 #000a !important;
+  }
+  #modal .bg-white, #saleModal .bg-white, #returnModal .bg-white {
+    background: #23232a !important;
+    color: #ffecc7 !important;
+    border-color: #b6893b;
+  }
+  #searchInput {
+    background: #23232a;
+    color: #ffecc7;
+    border-color: #b6893b;
+  }
+  #searchInput:focus {
+    border-color: #ffecc7;
+    box-shadow: 0 0 0 2px #ffecc744;
+  }
+  #lowStockAlert {
+    background: #7f1d1d;
+    color: #ffecc7;
+    border-right: 4px solid #ef4444;
+    text-shadow: 0 1px 2px #0008;
+  }
+  section > div > h2 {
+    color: #ffecc7;
+    text-shadow: 0 1px 2px #000a;
+  }
+  table, th, td, label, input, select, textarea {
+    color: #ffecc7 !important;
+  }
+  button, label[for] {
+    color: #ffecc7 !important;
+    text-shadow: 0 1px 2px #000a;
+  }
+}
+
+/* وضوح النصوص في كل الحالات */
+th, td, label, input, select, textarea {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 #000, 0 0px 1px #0002;
+}
+
+/* تنبيهات النجاح والخطأ */
+.alert-success {
+  background: #d1fae5;
+  color: #065f46;
+  border-right: 4px solid #10b981;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+.alert-error {
+  background: #fee2e2;
+  color: #991b1b;
+  border-right: 4px solid #ef4444;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* صندوق التنبيهات */
+#alertBox {
+  display: none;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  text-align: center;
+}
+#alertBox.success {
+  background: #d1fae5;
+  color: #065f46;
+  border-right: 4px solid #10b981;
+}
+#alertBox.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border-right: 4px solid #ef4444;
+}

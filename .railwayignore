@@ -1,0 +1,10 @@
+node_modules
+.replit
+.config
+.git
+.cache
+dist
+*.log
+.env
+.env.local
+replit.nix
